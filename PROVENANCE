@@ -1,0 +1,13 @@
+zero-indexer-shim Caution enclave ('zero-shim-testnet')
+source repo:     github.com/ShieldedLabs/zero-indexer
+serves:          zero.testnet.zec.rocks (TLS terminated in-enclave, ACME production)
+backend:         199.170.132.107:443 verified as na-jfk.testnet.metal.zec.rocks
+diversion:       OFF (forward-only, no privacy)
+app source:      https://github.com/zecrocks/zero-shim-testnet-deploy
+source commit:   29192deab896fb36175f2da1163ccc61f7e31ef5
+expected binary: ce5eca65d4146cf3fb5fa021c1826d4320e22a26d624f18b97f14a7a5419dadd
+
+The binary inside this EIF should hash to the value above. Verify with:
+  git clone https://github.com/ShieldedLabs/zero-indexer && cd zero-indexer
+  git checkout 29192deab896fb36175f2da1163ccc61f7e31ef5
+  sh shim/deploy/reproduce.sh
